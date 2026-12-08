@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Explore AYMAN's specialty coffee concept, with origin details, roast profiles, tasting notes and bag sizes.">
+  <title>AYMAN — Specialty Coffee, Casablanca</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23241e19'/%3E%3Ctext x='16' y='23' text-anchor='middle' fill='%23f5f0e8' font-size='22' font-family='Georgia'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo" aria-label="AYMAN home" data-i18n-aria-label="brand-home">AYMAN<span>.</span></a>
+    <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" data-i18n-aria-label="open-menu">☰</button>
+    <nav id="main-nav" aria-label="Main navigation" data-i18n-aria-label="main-navigation">
+      <a href="#shop" data-i18n="nav-coffee">Coffee</a>
+      <a href="#story" data-i18n="nav-approach">Our approach</a>
+      <a href="#journal" data-i18n="nav-journal">The journal</a>
+    </nav>
+    <button class="language-button" id="language-toggle" type="button" aria-label="Switch to Arabic">العربية</button>
+    <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping bag" data-i18n-aria-label="open-bag">
+      <span data-i18n="bag">Bag</span> <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&amp;fit=crop&amp;w=2200&amp;q=88" alt="Coffee being carefully prepared in a warm, sunlit roastery" data-i18n-alt="hero-alt" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-beans" aria-hidden="true">
+        <span class="falling-bean falling-bean--1"></span>
+        <span class="falling-bean falling-bean--2"></span>
+        <span class="falling-bean falling-bean--3"></span>
+        <span class="falling-bean falling-bean--4"></span>
+        <span class="falling-bean falling-bean--5"></span>
+        <span class="falling-bean falling-bean--6"></span>
+        <span class="falling-bean falling-bean--7"></span>
+        <span class="falling-bean falling-bean--8"></span>
+      </div>
+      <svg class="hero-cup" viewBox="0 0 160 180" aria-hidden="true">
+        <defs>
+          <linearGradient id="glass-fill" x1="0" x2="1" y1="0" y2="1">
+            <stop stop-color="#fff8eb" stop-opacity=".32"></stop>
+            <stop offset=".48" stop-color="#d8c6ae" stop-opacity=".08"></stop>
+            <stop offset="1" stop-color="#fff8eb" stop-opacity=".22"></stop>
+          </linearGradient>
+          <linearGradient id="coffee-fill" x1="0" x2="0" y1="0" y2="1">
+            <stop stop-color="#a96e3f"></stop>
+            <stop offset=".2" stop-color="#744323"></stop>
+            <stop offset="1" stop-color="#321c10"></stop>
+          </linearGradient>
+          <clipPath id="cup-interior">
+            <path d="M40 38h80l-10 94c-2 15-12 21-30 21s-28-6-30-21z"></path>
+          </clipPath>
+        </defs>
+        <g class="cup-steam">
+          <path d="M62 27c-8-9 8-13 1-22"></path>
+          <path d="M80 24c-7-9 8-13 1-22"></path>
+          <path d="M98 27c-8-9 8-13 1-22"></path>
+        </g>
+        <path class="cup-handle" d="M124 53h9c20 0 20 49 0 49h-12"></path>
+        <path class="cup-body" d="M32 31h96l-11 104c-2 17-15 26-37 26s-35-9-37-26z"></path>
+        <g class="cup-liquid" clip-path="url(#cup-interior)">
+          <rect x="38" y="34" width="84" height="123" fill="url(#coffee-fill)"></rect>
+          <ellipse cx="80" cy="38" rx="40" ry="7" fill="#b77c4a"></ellipse>
+        </g>
+        <path class="cup-outline" d="M32 31h96l-11 104c-2 17-15 26-37 26s-35-9-37-26z"></path>
+        <ellipse class="cup-rim" cx="80" cy="32" rx="48" ry="8"></ellipse>
+        <path class="cup-glint" d="M43 40l9 84c1 10 5 16 11 19"></path>
+      </svg>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero-eyebrow">SPECIALTY COFFEE · CASABLANCA</p>
+        <h1 data-i18n-html="hero-title">Take the<br>long way <em>to coffee.</em></h1>
+        <p data-i18n="hero-description">Beautifully considered coffees, sourced with care and roasted fresh for the everyday ritual.</p>
+        <a href="#shop" class="main-button"><span data-i18n="hero-cta">Explore the collection</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <span class="hero-index" data-i18n="hero-index">AYMAN / 001</span>
+      <span class="hero-caption" data-i18n="hero-caption">SLOW ROASTED · ALWAYS FRESH</span>
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow" data-i18n="intro-eyebrow">A BETTER KIND OF EVERYDAY</p>
+      <h2 data-i18n-html="intro-title">Good coffee asks<br>for <em>a little attention.</em></h2>
+      <p data-i18n="intro-copy">We work with thoughtful producers, buy coffees at their best, and roast in small batches. Nothing complicated. Just more care in every cup.</p>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="collection-eyebrow">THE AYMAN COFFEE EDIT</p>
+          <h2 data-i18n-html="collection-title">Find your <em>daily favourite.</em></h2>
+        </div>
+        <p class="section-aside" data-i18n-html="collection-aside">Freshly roasted in small batches.<br>Choose a coffee, then choose your bag.</p>
+      </div>
+
+      <div class="shop-tools">
+        <label class="search-wrap"><span class="visually-hidden" data-i18n="search-label">Search coffees</span><input type="search" id="search" placeholder="Search by coffee, origin or tasting note" data-i18n-placeholder="search-placeholder"></label>
+        <label><span class="visually-hidden" data-i18n="filter-label">Filter by brew style</span><select id="category">
+          <option value="all" data-i18n="filter-all">All brew styles</option>
+          <option value="espresso" data-i18n="espresso">Espresso</option>
+          <option value="filter" data-i18n="filter">Filter</option>
+        </select></label>
+        <label><span class="visually-hidden" data-i18n="sort-label">Sort coffees</span><select id="sort">
+          <option value="featured" data-i18n="sort-featured">Featured</option>
+          <option value="low" data-i18n="sort-low">Price: low to high</option>
+          <option value="high" data-i18n="sort-high">Price: high to low</option>
+        </select></label>
+      </div>
+      <p class="results-count" id="results-count" aria-live="polite"></p>
+      <div class="products-grid" id="products"></div>
+      <p class="catalog-disclaimer" data-i18n="catalog-disclaimer">Concept catalogue for demonstration. AYMAN cartons are branded visual concepts; prices, roast profiles and availability are illustrative. No coffee is being sold or shipped through this page.</p>
+    </section>
+
+    <section class="craft" id="story">
+      <div class="craft-photo">
+        <img src="https://images.pexels.com/photos/4349954/pexels-photo-4349954.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1500" alt="A barista steaming milk on a professional espresso machine" data-i18n-alt="craft-alt" loading="lazy">
+        <span data-i18n="craft-caption">CARE AT THE ESPRESSO BAR</span>
+      </div>
+      <div class="craft-copy">
+        <p class="eyebrow" data-i18n="craft-eyebrow">FROM ORIGIN TO YOUR CUP</p>
+        <h2 data-i18n-html="craft-title">Let the coffee<br>tell you <em>where it's from.</em></h2>
+        <p data-i18n="craft-copy">Every lot has its own character. We keep the roast honest, share the details that matter, and let the place, people and harvest speak for themselves.</p>
+        <a href="#shop" class="text-link"><span data-i18n="craft-cta">Meet the coffees</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="journal" id="journal">
+      <div class="journal-photo">
+        <img src="https://images.pexels.com/photos/2748538/pexels-photo-2748538.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Coffee poured from a French press into a clear glass cup" data-i18n-alt="journal-alt" loading="lazy">
+      </div>
+      <div class="journal-copy">
+        <p class="eyebrow" data-i18n="journal-eyebrow">A SMALL MOMENT, WELL MADE</p>
+        <h2 data-i18n-html="journal-title">Make time<br>for the <em>first cup.</em></h2>
+        <p data-i18n="journal-copy">Good coffee doesn't need a special occasion. It can be the occasion.</p>
+        <a href="#shop" class="main-button"><span data-i18n="journal-cta">Choose your coffee</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo" aria-label="AYMAN home" data-i18n-aria-label="brand-home">AYMAN<span>.</span></a>
+    <p data-i18n="footer-tagline">Thoughtful coffee. Slower moments.</p>
+    <p>© <span id="year"></span> <span data-i18n="footer-location">AYMAN Coffee · Casablanca, Morocco</span></p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart" aria-hidden="true" aria-label="Shopping bag" data-i18n-aria-label="open-bag">
+    <div class="cart-header">
+      <div><p class="eyebrow" data-i18n="bag-eyebrow">YOUR SELECTION</p><h2><span data-i18n="bag-title">Your bag</span> <span id="cart-heading-count">(0)</span></h2></div>
+      <button id="close-cart" class="close-button" type="button" aria-label="Close bag" data-i18n-aria-label="close-bag">×</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-line"><span data-i18n="subtotal">Subtotal</span><strong id="cart-total">0 MAD</strong></div>
+      <p class="delivery-note" data-i18n="delivery-note">Free delivery to all Moroccan cities.</p>
+      <button class="main-button checkout-button" id="checkout-button" type="button"><span data-i18n="checkout-cta">Continue to checkout</span><span aria-hidden="true">↗</span></button>
+      <p class="small-note" data-i18n="checkout-note">Demonstration checkout only — no payment or order is transmitted.</p>
+    </div>
+  </aside>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-button modal-close" type="button" aria-label="Close product details" data-i18n-aria-label="close-details">×</button>
+      <div id="modal-product"></div>
+    </div>
+  </div>
+
+  <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <form id="checkout-form" novalidate>
+      <button class="close-button checkout-close" id="close-checkout" type="button" aria-label="Close checkout" data-i18n-aria-label="close-checkout">×</button>
+      <p class="eyebrow" data-i18n="demo-eyebrow">DEMO CHECKOUT · NO PAYMENT TAKEN</p>
+      <h2 id="checkout-title" data-i18n="checkout-title">A few details.</h2>
+      <p class="checkout-intro" data-i18n="checkout-intro">This preview won't send an order or charge you. Fill in the form to see a sample order summary.</p>
+      <div class="checkout-summary" id="checkout-summary"></div>
+      <div class="form-field"><label for="customer-name" data-i18n="name-label">Full name</label><input id="customer-name" name="name" autocomplete="name" required minlength="2"><span class="field-error" id="name-error"></span></div>
+      <div class="form-field"><label for="customer-phone" data-i18n="phone-label">Phone number</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[+0-9 ()-]{8,20}"><span class="field-error" id="phone-error"></span></div>
+      <div class="form-field"><label for="customer-address" data-i18n="address-label">Delivery area / address</label><textarea id="customer-address" name="address" autocomplete="street-address" rows="2" required minlength="5"></textarea><span class="field-error" id="address-error"></span></div>
+      <p class="checkout-demo-note" data-i18n="checkout-demo-note">No data leaves this browser. This is a demonstration only, not a connected store.</p>
+      <button class="main-button checkout-submit" type="submit"><span data-i18n="review-order">Review demo order</span><span aria-hidden="true">↗</span></button>
+      <p class="checkout-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

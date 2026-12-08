@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a91625">
+  <title>Wydad Store — Rouge & Blanc</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">L’ESPRIT WYDAD, À PORTER PARTOUT <span>✦</span> COLLECTION SUPPORTERS</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Wydad Store, accueil">
+      <span class="brand-mark">WAC</span>
+      <span class="brand-name">WY<span>DAD</span><small>STORE · ROUGE & BLANC</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#collection" data-i18n="nav-collection">Collection</a>
+      <a href="#story" data-i18n="nav-story">Notre esprit</a>
+      <a href="#footer" data-i18n="nav-contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">العربية</button>
+      <button class="cart-button" id="open-cart" type="button"><span data-i18n="cart">Panier</span><span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero-eyebrow">POUR LES ROUGES, DEPUIS CASA</span></p>
+        <h1 data-i18n="hero-title">Le rouge et blanc,<br><em>une fierté à porter.</em></h1>
+        <p class="hero-description" data-i18n="hero-description">Maillots, vestes et accessoires pour vivre chaque match avec le Wydad — au stade comme dans la rue.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection"><span data-i18n="shop-now">DÉCOUVRIR LA COLLECTION</span><span aria-hidden="true">↗</span></a>
+          <span class="hero-note" data-i18n="hero-note">ROUGE DEPUIS 1937</span>
+        </div>
+        <div class="hero-perks">
+          <span><b>01</b><span data-i18n="perk-one">Style supporters</span></span>
+          <span><b>02</b><span data-i18n="perk-two">Livraison au Maroc</span></span>
+          <span><b>03</b><span data-i18n="perk-three">Tailles du XS au XXL</span></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration d’un supporter en tenue rouge et blanche">
+        <div class="hero-stamp">CASA<br><span>✦</span><br>1937</div>
+        <svg class="hero-illustration" viewBox="0 0 640 560" role="img" aria-label="Illustration originale d’un joueur en tenue rouge">
+          <defs>
+            <linearGradient id="hero-red" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d8323d"/><stop offset="1" stop-color="#8f1120"/></linearGradient>
+            <pattern id="stadium-lines" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36 36 0" stroke="#fff" stroke-opacity=".09"/></pattern>
+          </defs>
+          <rect width="640" height="560" fill="#b41d2c"/>
+          <rect width="640" height="560" fill="url(#stadium-lines)"/>
+          <circle cx="478" cy="120" r="95" fill="#d94a52" opacity=".58"/>
+          <path d="M0 420Q145 375 280 422T640 404V560H0Z" fill="#891422" opacity=".55"/>
+          <path d="M48 435h536" stroke="#f8e9dc" stroke-opacity=".65" stroke-width="2"/>
+          <path d="M258 171q58-36 116 0l44 46-31 45-18-17 8 123H206l8-123-18 17-31-45z" fill="url(#hero-red)" stroke="#f8e9dc" stroke-width="4"/>
+          <path d="m258 171 58 26 58-26 27 28-29 40-24-20-5 149H257l-5-149-24 20-29-40z" fill="#be202f"/>
+          <path d="m258 171 58 26-31 28-43-30zm58 26 58-26 16 24-43 30z" fill="#f8e9dc"/>
+          <path d="M308 224h16v137h-16z" fill="#f3e8dc"/>
+          <path d="M230 274h176" stroke="#f5eee4" stroke-opacity=".68" stroke-width="6"/>
+          <circle cx="316" cy="119" r="48" fill="#9d6044"/>
+          <path d="M268 116q6-55 54-57 43 2 45 45-22-20-44-13-25 8-55 25" fill="#201c1a"/>
+          <path d="M279 161q36 28 73 0" fill="none" stroke="#633c31" stroke-width="4"/>
+          <path d="M267 218 198 229l-49 90 40 20 61-63zm139 0 69 11 49 90-40 20-61-63z" fill="#ad1b2b" stroke="#f8e9dc" stroke-width="4"/>
+          <path d="m257 361-4 93h52l14-91zm67 2 14 91h51l-4-93z" fill="#eee7df"/>
+          <path d="M253 451h54l-9 68H242zm82 0h54l12 68h-55z" fill="#242222"/>
+          <path d="M238 517h61v17h-68zm95 0h67l8 17h-70z" fill="#f2e7dc"/>
+          <circle cx="495" cy="375" r="47" fill="#f2e7dc"/>
+          <path d="m495 345 19 14-7 23h-24l-7-23zm-25 19-17 12 9 23 23-1 7-22zm51 0 18 12-9 23-23-1-7-22z" fill="#232121"/>
+          <path d="M495 328v17m-46 31 16 10m60-10-16 10m-43 36 5 17m43-17-5 17" stroke="#232121" stroke-width="3"/>
+        </svg>
+        <div class="jacket-callout">
+          <svg class="callout-jacket" viewBox="0 0 100 120" role="img" aria-label="Illustration de veste rouge et blanche">
+            <path d="m31 15 18-8h14l18 8 15 18-13 13-9-8v68H26V38l-9 8L4 33z" fill="#ad1827" stroke="#79111d" stroke-width="2"/>
+            <path d="m31 15 18 10-9 11-17-12zm32 0L45 25l9 11 17-12z" fill="#f7f4ef"/>
+            <path d="M47 25h6v81h-6z" fill="#f7f4ef"/>
+            <path d="M27 58h46" stroke="#f7f4ef" stroke-width="3" opacity=".8"/>
+            <path d="M26 96h48" stroke="#f7f4ef" stroke-width="3"/>
+          </svg>
+          <div class="callout-copy">
+            <span class="callout-tag" data-i18n="new-drop">NOUVEAU DROP</span>
+            <strong data-i18n="jacket-name">Veste d’échauffement</strong>
+            <small data-i18n="jacket-caption">Rouge, blanche, prête pour le match.</small>
+            <a href="#collection" data-i18n="view-products">VOIR LES ARTICLES ↗</a>
+          </div>
+        </div>
+        <span class="hero-vertical-note">WY<strong>DAD</strong> · CASA</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Wydad"><span>DAIMA WYDAD</span><i>✦</i><span>ROUGE & BLANC</span><i>✦</i><span>CASA EST ROUGE</span><i>✦</i><span>DAIMA WYDAD</span><i>✦</i><span>ROUGE & BLANC</span></section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="collection-eyebrow">LE VESTIAIRE DES SUPPORTERS</p><h2 data-i18n="collection-title">Porte tes couleurs.</h2></div>
+        <p data-i18n="collection-description">Des idées de maillots et d’équipements à personnaliser avec les références officielles du club.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtrer les produits" id="filters">
+        <button class="filter-button active" type="button" data-filter="all" data-i18n="filter-all">Tout voir</button>
+        <button class="filter-button" type="button" data-filter="maillots" data-i18n="filter-shirts">Maillots</button>
+        <button class="filter-button" type="button" data-filter="training" data-i18n="filter-training">Entraînement</button>
+        <button class="filter-button" type="button" data-filter="accessoires" data-i18n="filter-accessories">Accessoires</button>
+        <button class="filter-button" type="button" data-filter="chaussures" data-i18n="filter-shoes">Chaussures</button>
+        <span class="filter-note" data-i18n="filter-note">EXEMPLES DE PRODUITS</span>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="catalog-note" data-i18n="catalog-note">Maquettes de démonstration : visuels, prix, marques et disponibilités à confirmer avant publication.</p>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-mark">W<span>.</span></div>
+      <div><p class="eyebrow" data-i18n="story-eyebrow">UN CLUB, UNE VILLE, UNE FAMILLE</p><h2 data-i18n="story-title">De Casa. Pour toujours.</h2><p data-i18n="story-copy">Le jour du match, dans les tribunes ou dans la rue : le rouge et blanc nous rassemble. Compose ton look supporter avec les pièces qui te ressemblent.</p></div>
+      <a class="button button-light" href="#collection"><span data-i18n="story-cta">TROUVER MON LOOK</span><span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <a class="brand brand-footer" href="#"><span class="brand-mark">WAC</span><span class="brand-name">WY<span>DAD</span><small>STORE · ROUGE & BLANC</small></span></a>
+    <p data-i18n="footer-note">Prototype de boutique supporters — les produits présentés sont des exemples non officiels.</p>
+    <span>© <span id="year"></span> WYDAD STORE</span>
+  </footer>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Fermer">×</button></form>
+    <p class="eyebrow" data-i18n="dialog-eyebrow">PERSONNALISE TON CHOIX</p>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-description" id="dialog-description"></p>
+    <label for="option-size" data-i18n="size-label">Taille</label>
+    <select id="option-size"></select>
+    <label for="option-color" data-i18n="color-label">Coloris</label>
+    <select id="option-color"></select>
+    <button class="button button-dark dialog-add" id="dialog-add" type="button"><span data-i18n="add-to-cart">AJOUTER AU PANIER</span><span aria-hidden="true">↗</span></button>
+  </dialog>
+
+  <dialog class="cart-dialog" id="cart-dialog">
+    <div class="cart-heading"><div><p class="eyebrow" data-i18n="cart-eyebrow">TA SÉLECTION</p><h2 data-i18n="cart-title">Mon panier</h2></div><button class="dialog-close" id="close-cart" aria-label="Fermer">×</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-total"><span data-i18n="cart-total">Total estimé</span><strong id="cart-total">0 DH</strong></div>
+    <p class="cart-disclaimer" data-i18n="cart-disclaimer">Prototype de démonstration : aucune commande réelle n’est envoyée.</p>
+    <button class="button button-dark cart-continue" id="continue-shopping" type="button"><span data-i18n="continue-shopping">CONTINUER MES ACHATS</span><span aria-hidden="true">↗</span></button>
+  </dialog>
+</body>
+</html>
